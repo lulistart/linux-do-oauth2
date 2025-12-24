@@ -1,0 +1,24 @@
+{
+  "tasks": {
+    "start": "deno run --allow-net --allow-read --allow-write --allow-env main.ts",
+    "dev": "deno run --allow-net --allow-read --allow-write --allow-env --watch main.ts"
+  },
+  "imports": {
+    "oak": "https://deno.land/x/oak@v12.6.1/mod.ts"
+  },
+  "port": 8000,
+  "oauth": {
+    "clientId": "hi3geJYfTotoiR5S62u3rh4W5tSeC5UG",
+    "clientSecret": "VMPBVoAfOB5ojkGXRDEtzvDhRLENHpaN",
+    "redirectUri": "http://localhost:8000/oauth2/callback"
+  },
+  "proxy": {
+    "enabled": true,
+    "urls": [
+      "http://127.0.0.1:1080",
+      "http://127.0.0.1:7890",
+      "http://127.0.0.1:8080"
+    ],
+    "timeout": 10000
+  }
+}
